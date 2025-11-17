@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모의 면접 훈련 미션지</title>
+    <!-- Tailwind CSS 로드 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter 폰트 사용을 위한 설정 -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+        }
+        /* LaTeX 스타일의 위첨자/아래첨자 재현 */
+        sup {
+            font-size: 0.75em;
+            vertical-align: super;
+            line-height: 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-4 md:p-10">
+
+    <div class="max-w-5xl mx-auto">
+        <!-- 페이지 전체 제목 -->
+        <header class="text-center mb-10">
+            <h1 class="text-3xl md:text-5xl font-bold text-gray-800">🚀 신규 모의 면접 훈련 시나리오</h1>
+            <p class="text-lg md:text-xl text-gray-600 mt-2">[POSTECH & KENTECH 창의성 면접 대비]</p>
+        </header>
+
+        <p class="text-center bg-white p-6 rounded-xl shadow-md text-gray-700 max-w-3xl mx-auto mb-10">
+            이 자료는 POSTECH 및 KENTECH의 창의성 면접(개인과제, 그룹활동) 유형에 맞춰, 학생들이 문제 해결 능력과 협업 능력을 훈련할 수 있도록 제작된 새로운 예시 문항입니다.
+        </p>
+
+        <!-- 1. 개인과제 카드 -->
+        <article class="bg-white rounded-2xl shadow-xl overflow-hidden mb-12">
+            <!-- 카드 헤더 -->
+            <div class="bg-gradient-to-r from-blue-600 to-blue-800 p-6 md:p-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">1. 🧊 개인과제 (Mission)</h2>
+                <p class="text-xl md:text-2xl text-blue-100 mt-1">북극 기지 조난 시나리오</p>
+            </div>
+
+            <div class="p-6 md:p-10">
+                <!-- Prologue -->
+                <section class="mb-8">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-3 border-b-2 border-blue-200 pb-2">Prologue (상황)</h3>
+                    <blockquote class="bg-blue-50 border-l-4 border-blue-500 text-gray-700 p-5 rounded-r-lg italic leading-relaxed">
+                        "당신은 '알파' 북극 과학 기지의 신입 연구원입니다. 강력한 태양풍이 지구를 강타하여, 기지의 주 전력망과 위성 통신이 모두 두절되었습니다. 중앙 난방이 꺼지고 기지 전체가 비상 전력으로 간신히 버티고 있지만, 이마저도 1시간 뒤면 종료될 예정입니다.
+                        <br><br>
+                        당신은 현재 본관에서 200m 떨어진 '제3 실험동'에 고립되어 있습니다. 외부 온도는 영하 40°C이며, 강력한 눈보라가 몰아치고 있습니다. 본관에 있는 다른 대원들과의 통신은 두절된 상태이며, 그들의 생사도 알 수 없습니다. 당신의 목표는 생존하여 본관으로 무사히 복귀하거나 구조 신호를 보내는 것입니다."
+                    </blockquote>
+                </section>
+
+                <!-- MISSION 1 -->
+                <section class="mb-8">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">MISSION 1: 비상 물품 확보</h3>
+                    <p class="text-gray-600 mb-5 text-lg">"제3 실험동의 비상 캐비닛을 열자 6개의 물품이 있습니다. 하지만 당신의 방한복 주머니에는 단 4개의 물품만 들어갈 공간이 있습니다. 1시간 뒤 비상 전력이 꺼지기 전에, 가장 중요한 물품 4가지를 선택해야 합니다."</p>
+                    
+                    <div class="bg-gray-50 p-5 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-bold text-gray-700 mb-3">[비상 캐비닛 물품 목록]</h4>
+                        <ol class="list-decimal list-inside space-y-2 text-gray-800">
+                            <li><span class="font-semibold">고용량 리튬 배터리 팩</span> (USB 포트 2개, 50,000mAh)</li>
+                            <li><span class="font-semibold">화학용 손난로 10개</span> (개봉 시 8시간 지속)</li>
+                            <li><span class="font-semibold">10m 길이의 나일론 로프</span> (최대 하중 200kg)</li>
+                            <li><span class="font-semibold">휴대용 수동 크랭크 라디오</span> (비상 주파수 송수신 가능, 안테나 일부 손상)</li>
+                            <li><span class="font-semibold">신호용 플레어 건 (조명탄)</span> (탄약 3발 포함)</li>
+                            <li><span class="font-semibold">멀티 툴</span> (칼, 플라이어, 드라이버, 캔따개 포함)</li>
+                        </ol>
+                    </div>
+
+                    <!-- 질문들 -->
+                    <div class="space-y-5 mt-6">
+                        <div class="border border-gray-200 rounded-lg p-5 shadow-sm">
+                            <h4 class="font-bold text-blue-700">[질문 1-1]</h4>
+                            <p class="text-gray-700 mt-1">생존을 위해 가장 중요하다고 생각하는 물품 4가지를 우선순위에 따라 나열하고, 그 이유를 설명하세요.</p>
+                        </div>
+                        <div class="border border-gray-200 rounded-lg p-5 shadow-sm">
+                            <h4 class="font-bold text-blue-700">[질문 1-2]</h4>
+                            <p class="text-gray-700 mt-1">당신이 선택한 물품 중 1가지를 골라, 그 물품의 본래 기능 외에 활용할 수 있는 창의적인 용도 2가지를 제시하고, 각각의 과학적 원리를 설명하세요.</p>
+                        </div>
+                        <div class="border border-gray-200 rounded-lg p-5 shadow-sm">
+                            <h4 class="font-bold text-blue-700">[질문 1-3]</h4>
+                            <p class="text-gray-700 mt-1">당신이 선택한 물품 중 2가지 이상을 조합하여, 현재의 위기 상황(예: 본관으로 이동, 통신 시도)을 해결할 수 있는 새로운 도구나 방법을 1가지 고안하고, 그 작동 원리를 설명하세요.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MISSION 2 -->
+                <section>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">MISSION 2: 생존 전략 수립</h3>
+                    <div class="border border-gray-200 rounded-lg p-5 shadow-sm">
+                        <h4 class="font-bold text-blue-700">[질문 2-1]</h4>
+                        <p class="text-gray-700 mt-1 mb-3">선택한 4개의 물품을 바탕으로, 당신의 생존 및 복귀 전략을 시간의 흐름(단기-중기-장기)에 따라 구체적으로 설명하세요.</p>
+                        <ul class="list-disc list-inside space-y-2 text-gray-700">
+                            <li><span class="font-semibold text-gray-800">단기 (1시간 이내):</span> 비상 전력이 끊기기 전에 무엇을 할 것인가?</li>
+                            <li><span class="font-semibold text-gray-800">중기 (1~24시간):</span> 제3 실험동에서 버틸 것인가, 본관으로 이동할 것인가? 이동한다면 그 방법은?</li>
+                            <li><span class="font-semibold text-gray-800">장기 (24시간 이후):</span> 본관 합류에 실패했거나 본관이 파괴되었을 경우, 어떻게 구조 신호를 보낼 것인가?</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </article>
+
+        <!-- 2. 그룹활동 카드 -->
+        <article class="bg-white rounded-2xl shadow-xl overflow-hidden">
+            <!-- 카드 헤더 -->
+            <div class="bg-gradient-to-r from-purple-600 to-purple-800 p-6 md:p-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">2. 🌕 그룹활동 (Harmony)</h2>
+                <p class="text-xl md:text-2xl text-purple-100 mt-1">차세대 자원 협상 시나리오</p>
+            </div>
+
+            <div class="p-6 md:p-10">
+                <!-- Scenario -->
+                <section class="mb-8">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-3 border-b-2 border-purple-200 pb-2">Scenario (상황)</h3>
+                    <blockquote class="bg-purple-50 border-l-4 border-purple-500 text-gray-700 p-5 rounded-r-lg italic leading-relaxed">
+                        "때는 2077년, 인류는 심각한 에너지 위기에 직면해 있습니다. 유일한 희망은 달의 '헬륨-3' (<sup>3</sup>He) 자원을 이용한 핵융합 발전입니다. 최근 '고요의 바다' 인근에서 막대한 양의 헬륨-3 매장지가 발견되었으나, 이 지역의 소유권을 두고 세 개의 강력한 경제 블록(테란 연방, 노바 기업, 셀레네 동맹)이 대립하고 있습니다.
+                        <br><br>
+                        UN의 중재 하에, 세 블록은 자원 개발을 위한 공동 협상을 시작합니다. 만약 24시간 내에 '고요의 바다 협약'이 타결되지 않으면, 헬륨-3 개발은 무기한 동결되고 인류는 에너지 암흑기에 접어들게 됩니다. 여러분은 각 블록의 수석 대표단입니다."
+                    </blockquote>
+                </section>
+
+                <!-- 단계별 과제 -->
+                <section class="mb-8">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">📜 단계별 과제</h3>
+                    <ol class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 bg-purple-100 text-purple-700 font-bold rounded-full mr-4">1</span>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">STEP 1: 국가 배정 및 역할 분담 (총 20분)</h4>
+                                <ul class="list-disc list-outside ml-5 text-gray-600 mt-1">
+                                    <li>각 팀(블록)은 아래의 '블록별 전략 정보 시트'를 받습니다.</li>
+                                    <li>팀 내에서 각자의 역할을 정합니다. (예: 수석대표, 과학기술 수석, 자원/재무 수석)</li>
+                                    <li>자신들의 강점과 약점을 분석하고, 협상의 3가지 핵심 목표를 정합니다.</li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 bg-purple-100 text-purple-700 font-bold rounded-full mr-4">2</span>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">STEP 2: 국제 협상 (총 25분)</h4>
+                                <ul class="list-disc list-outside ml-5 text-gray-600 mt-1">
+                                    <li>세 블록의 대표단이 모두 모여 협상을 진행합니다.</li>
+                                    <li>핵심 의제 3가지에 대해 모든 블록이 동의하는 합의안을 도출해야 합니다.</li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 flex items-center justify-center w-10 h-10 bg-purple-100 text-purple-700 font-bold rounded-full mr-4">3</span>
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800">STEP 3: 공동 협약서 작성 및 발표 (총 15분)</h4>
+                                <ul class="list-disc list-outside ml-5 text-gray-600 mt-1">
+                                    <li>합의된 내용을 바탕으로 '고요의 바다 공동 협약서'를 작성합니다.</li>
+                                    <li>각 블록은 1분씩 돌아가며 협상 결과와 의의를 발표합니다.</li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+
+                <!-- 전략 정보 시트 (테이블) -->
+                <section class="mb-8">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">📊 블록별 전략 정보 시트</h3>
+                    <!-- 테이블 스크롤을 위한 래퍼 -->
+                    <div class="overflow-x-auto shadow-md rounded-lg">
+                        <table class="w-full min-w-max text-left border-collapse">
+                            <thead class="bg-gray-100">
+                                <tr>
+                                    <th class="p-4 border-b border-gray-300 font-bold text-gray-700">블록</th>
+                                    <th class="p-4 border-b border-gray-300 font-bold text-gray-700"><span class="mr-2">🌍</span>테란 연방 (Terra Federation)</th>
+                                    <th class="p-4 border-b border-gray-300 font-bold text-gray-700"><span class="mr-2">💰</span>노바 기업 (Nova Corp.)</th>
+                                    <th class="p-4 border-b border-gray-300 font-bold text-gray-700"><span class="mr-2">🚛</span>셀레네 동맹 (Selene Alliance)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="bg-white">
+                                    <td class="p-4 border-b border-gray-200 font-semibold align-top">강점</td>
+                                    <td class="p-4 border-b border-gray-200 align-top">최고의 핵융합 기술: 헬륨-3를 에너지로 변환하는 유일한 기술 보유. (기술력 ★★★★★)</td>
+                                    <td class="p-4 border-b border-gray-200 align-top">압도적 자본력: 달 기지 건설 및 운영 자금을 모두 부담 가능. (자본력 ★★★★★)</td>
+                                    <td class="p-4 border-b border-gray-200 align-top">독점적 채굴/운송: 달 표면 채굴 로봇과 지구-달 궤간 화물선을 독점. (생산/물류 ★★★★★)</td>
+                                </tr>
+                                <tr class="bg-gray-50">
+                                    <td class="p-4 border-b border-gray-200 font-semibold align-top">약점</td>
+                                    <td class="p-4 border-b border-gray-200 align-top">자본/물류 부족: 기술은 있지만, 달에 기지를 짓거나 자원을 캐올 돈과 수단이 없음.</td>
+                                    <td class="p-4 border-b border-gray-200 align-top">기술 부재: 돈은 많지만, 헬륨-3를 정제하거나 에너지로 바꿀 기술이 전무함.</td>
+                                    <td class="p-4 border-b border-gray-200 align-top">에너지 절박: 보유한 기술과 자본이 3개 블록 중 가장 취약하며 에너지가 가장 절실함.</td>
+                                </tr>
+                                <tr class="bg-white">
+                                    <td class="p-4 border-b border-gray-200 font-semibold align-top">핵심 목표</td>
+                                    <td class="p-4 border-b border-gray-200 align-top text-red-600 font-medium">기술 표준(로열티) 확보</td>
+                                    <td class="p-4 border-b border-gray-200 align-top text-red-600 font-medium">개발 이익의 최대 확보</td>
+                                    <td class="p-4 border-b border-gray-200 align-top text-red-600 font-medium">저렴하고 안정적인 에너지 확보</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 공동 협약서 양식 -->
+                <section>
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">📑 공동 협약서 양식 (안)</h3>
+                    <div class="bg-gray-50 p-5 rounded-lg border border-gray-200">
+                        <h4 class="text-lg font-bold text-gray-700 mb-3">[고요의 바다 공동 협약서]</h4>
+                        <ul class="list-disc list-inside space-y-2 text-gray-800">
+                            <li><span class="font-semibold">제1조 (기술 협력):</span> 헬륨-3 핵융합 기술(테란 연방)은 어떤 조건으로 공유되어야 하는가?</li>
+                            <li><span class="font-semibold">제2조 (자본 및 비용 분담):</span> 달 기지 건설 및 운영 비용(노바 기업)은 어떻게 분담하고, 이익은 어떻게 배분하는가?</li>
+                            <li><span class="font-semibold">제3조 (채굴 및 자원 배분):</span> 헬륨-3 채굴(셀레네 동맹)은 누가 주관하며, 채굴된 자원은 각 블록에 어떤 비율로 배분되어야 하는가?</li>
+                            <li><span class="font-semibold">제4조 (기타 사항):</span></li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </article>
+        
+        <footer class="text-center text-gray-500 mt-10 pb-5">
+            POSTECH & KENTECH Mock Interview Simulation
+        </footer>
+    </div>
+
+</body>
+</html>
